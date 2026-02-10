@@ -1,0 +1,27 @@
+{
+  "_说明": "OpenAI 账户导入配置文件",
+  "_使用方法": [
+    "1. 复制此文件为 openai-accounts.json",
+    "2. 在 accounts 数组中添加账户信息",
+    "3. 运行: node scripts/openai-auto-login-import.js"
+  ],
+  "_字段说明": {
+    "email": "OpenAI 账户邮箱",
+    "password": "OpenAI 登录密码",
+    "emailPassword": "邮箱密码，用于通过 API 获取验证码"
+  },
+  "_邮箱验证码API": "https://ms.lqqq.cc/web/{email}----{emailPassword}",
+  
+  "accounts": [
+    {
+      "email": "example1@outlook.com",
+      "password": "YourOpenAIPassword",
+      "emailPassword": "YourEmailPassword"
+    },
+    {
+      "email": "example2@outlook.com",
+      "password": "YourOpenAIPassword",
+      "emailPassword": "YourEmailPassword"
+    }
+  ]
+}
